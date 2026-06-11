@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_DEk5AGW0EfGWTcs4kSzKrA" label="ProyectoGit" description="" language="java" technicalLabel="PROYECTOGIT" author="_DEk5AWW0EfGWTcs4kSzKrA" productVersion="Talend Data Services Platform-8.0.1.20260521_1039-patch" url="{&quot;commitLogPattern&quot;:&quot;{0}&quot;,&quot;location&quot;:&quot;https://github.com/oflores0401/git-adminTraining.git&quot;,&quot;settings&quot;:&quot;000&quot;,&quot;storage&quot;:&quot;git&quot;}" type="DQ" itemsRelationVersion="1.3" bigData="false">
+    <migrationTask xmi:id="_DFvWoGW0EfGWTcs4kSzKrA" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_DEk5AWW0EfGWTcs4kSzKrA" login="rmoran@labsuizo.com" firstName="Raul Ernesto" lastName=" Moran" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_1VfdYGW0EfGsYb08nk_wQQ" login="oflores@pensertrust.com" firstName="Marvin" lastName="Flores" type="DQ" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_1VfdYWW0EfGsYb08nk_wQQ" login="jreyes@pensertrust.com" firstName="Jaime" lastName="Reyes" type="DQ" additionnalData="{}"/>
+</xmi:XMI>
